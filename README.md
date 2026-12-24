@@ -2,7 +2,7 @@
 
 Sistema de citas para una barbería: los clientes reservan en línea desde el celular, el negocio maneja la agenda de cada barbero con usuarios y permisos, se mandan confirmaciones y recordatorios, y el dueño ve reportes de ingresos, ocupación y horas pico.
 
-**Demo:** https://agenda-barberia.onrender.com · Panel: entra con uno de los usuarios de prueba que aparecen en la pantalla de inicio de sesión (dueño, recepción o barbero). El plan gratuito tarda ~1 minuto en despertar la primera vez. La barbería y todos sus datos son **ficticios** y se restablecen cada 24 horas.
+**Demo:** https://agenda-barberia-t937.onrender.com · Panel: entra con uno de los usuarios de prueba que aparecen en la pantalla de inicio de sesión (dueño, recepción o barbero). El plan gratuito tarda ~1 minuto en despertar la primera vez. La barbería y todos sus datos son **ficticios** y se restablecen cada 24 horas.
 
 ![Reserva en línea desde el celular](docs/reservar.png)
 
